@@ -1,0 +1,5 @@
+Steps another agent can follow:
+1. Open GA6 question 2 and click Open your chart.
+2. In the Week dropdown pick Week 1, click each date button D01-D06, read the exact USD value shown under the chart.
+3. Pick Week 2 and repeat for D07-D12.
+4. Write report.json as {"assignment": "<Assignment ID on chart>", "values": {"D01": int, ...}}.
